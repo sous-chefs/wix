@@ -9,7 +9,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   lint-unit:
-    uses: sous-chefs/.github/.github/workflows/lint-unit.yml@v9.0.3
+    uses: sous-chefs/.github/.github/workflows/lint-unit.yml@v9.0.4
     permissions:
       actions: write
       checks: write
@@ -28,7 +28,7 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v7
       - name: Install Cinc Workstation
-        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.3
+        uses: sous-chefs/.github/.github/actions/install-workstation@v9.0.4
       - name: Test installed state and removal
         env:
           CHEF_LICENSE: accept-no-persist
